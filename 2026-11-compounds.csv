@@ -1,0 +1,102 @@
+peptide_slug,peptide_name,category,is_blend,median_price_per_mg,listings,vendors,min_price_per_mg,max_price_per_mg,spread_ratio,matched_vendor_spread_previous,matched_vendor_spread_current,window
+5-amino-1mq,5-Amino-1MQ,Mitochondrial,false,1.8900,73,39,0.2500,13.7980,55.1964,22.9974,55.1964,2026-11-24..2026-11-30
+ace-031,ACE-031,Growth Hormone & Muscle,false,123.5100,3,3,59.9900,129.9900,,,,2026-11-24..2026-11-30
+adamax,Adamax,Nootropic & Neurological,false,3.5995,20,13,2.1569,7.9980,3.7081,2.9633,3.7081,2026-11-24..2026-11-30
+adamax-1032,Adamax 1032,Nootropic & Neurological,false,5.5000,17,15,3.5740,11.9990,3.3573,3.3340,3.3573,2026-11-24..2026-11-30
+adipotide,Adipotide,Experimental,false,9.9480,5,4,8.7980,17.4950,,,,2026-11-24..2026-11-30
+ahk-cu,AHK-Cu,Skin & Cosmetic,false,0.4599,27,19,0.1660,0.9000,5.4220,5.4220,5.4220,2026-11-24..2026-11-30
+aicar,AICAR,GLP Agonist & Weight Loss,false,0.9998,5,5,0.7080,1.3998,1.9771,,,2026-11-24..2026-11-30
+aod-9604,AOD-9604,GLP Agonist & Weight Loss,false,7.9980,48,33,3.7000,19.0000,5.1351,3.6715,4.5894,2026-11-24..2026-11-30
+ara-290,ARA-290,Healing & Repair,false,4.2990,33,26,1.8212,7.9990,4.3920,3.1997,3.6277,2026-11-24..2026-11-30
+aviptadil,Aviptadil,Nootropic & Neurological,false,21.5990,1,1,21.5990,21.5990,,,,2026-11-24..2026-11-30
+bpc-157,BPC-157,Healing & Repair,false,4.0000,91,48,1.0800,13.8000,12.7778,6.9000,12.7778,2026-11-24..2026-11-30
+bpc-tb500-kpv-blend,BPC-157 + TB-500 + KPV Blend,Healing & Repair,true,2.3800,1,1,2.3800,2.3800,,,,2026-11-24..2026-11-30
+bronchogen,Bronchogen,Longevity & Bioregulators,false,2.8181,6,4,2.3700,5.8000,,,,2026-11-24..2026-11-30
+cagrilintide,Cagrilintide,GLP Agonist & Weight Loss,false,8.4600,64,40,2.1600,19.8000,9.1667,5.4009,8.7954,2026-11-24..2026-11-30
+cardiogen,Cardiogen,Longevity & Bioregulators,false,2.4998,11,9,1.3275,3.7995,2.8621,2.1466,2.8621,2026-11-24..2026-11-30
+cartalax,Cartalax,Longevity & Bioregulators,false,2.5995,20,16,1.6500,5.8000,3.5153,2.7620,3.5153,2026-11-24..2026-11-30
+cerebrolysin,Cerebrolysin,Nootropic & Neurological,false,0.7925,10,8,0.3255,1.1665,3.5833,3.5833,3.5833,2026-11-24..2026-11-30
+chonluten,Chonluten,Longevity & Bioregulators,false,3.7995,1,1,3.7995,3.7995,,,,2026-11-24..2026-11-30
+cjc-1295-dac,CJC-1295 With DAC,Growth Hormone & Muscle,false,9.9980,26,20,5.2150,22.0000,4.2186,3.6667,3.5427,2026-11-24..2026-11-30
+cjc-1295-no-dac,CJC-1295 No DAC,Growth Hormone & Muscle,false,6.4995,44,30,2.9220,19.0900,6.5332,7.1991,6.5332,2026-11-24..2026-11-30
+cjc-ipamorelin-blend,CJC-1295 + Ipamorelin Blend,Growth Hormone & Muscle,true,4.5495,72,47,1.0800,10.9000,10.0926,,,2026-11-24..2026-11-30
+cortagen,Cortagen,Longevity & Bioregulators,false,1.3275,5,5,1.3275,3.7995,2.8621,1.9815,2.8621,2026-11-24..2026-11-30
+crystagen,Crystagen,Longevity & Bioregulators,false,2.9995,1,1,2.9995,2.9995,,,,2026-11-24..2026-11-30
+deadpool-blend,Deadpool Blend,Healing & Repair,true,2.6831,10,10,1.9350,5.9995,3.1005,,,2026-11-24..2026-11-30
+dihexa,Dihexa,Nootropic & Neurological,false,5.6990,2,2,5.3990,5.9990,,,,2026-11-24..2026-11-30
+dsip,DSIP,Nootropic & Neurological,false,4.7000,53,39,2.2720,14.0000,6.1620,6.4615,6.1620,2026-11-24..2026-11-30
+eloralintide,Eloralintide,GLP Agonist & Weight Loss,false,11.9990,17,16,8.2490,17.9990,2.1820,2.0224,2.1820,2026-11-24..2026-11-30
+epitalon,Epitalon,Longevity & Bioregulators,false,2.2898,66,41,0.6800,9.1990,13.5279,10.8226,10.8226,2026-11-24..2026-11-30
+follistatin-344,Follistatin 344,Growth Hormone & Muscle,false,113.9000,1,1,113.9000,113.9000,,,,2026-11-24..2026-11-30
+foxo4-dri,FOXO4-DRI,Longevity & Bioregulators,false,9.9990,21,15,5.9850,19.9990,3.3415,2.3134,3.3415,2026-11-24..2026-11-30
+ghk,GHK,Healing & Repair,false,0.5500,1,1,0.5500,0.5500,,,,2026-11-24..2026-11-30
+ghk-cu,GHK-Cu,Skin & Cosmetic,false,0.5234,98,49,0.0900,2.1960,24.4000,17.9636,24.4000,2026-11-24..2026-11-30
+ghk-cu-kpv-blend,GHK-Cu + KPV Blend,Skin & Cosmetic,true,0.8718,16,13,0.5175,1.2165,2.3507,,,2026-11-24..2026-11-30
+ghrp-2,GHRP-2,Growth Hormone & Muscle,false,3.9985,14,9,1.7550,7.8000,4.4444,3.0769,4.4444,2026-11-24..2026-11-30
+ghrp-6,GHRP-6,Growth Hormone & Muscle,false,3.9980,13,9,1.7550,8.5000,4.8433,2.7613,4.5584,2026-11-24..2026-11-30
+glow-blend,GLOW Blend,Healing & Repair,true,1.2571,59,44,0.4857,3.0000,6.1767,,,2026-11-24..2026-11-30
+glutathione,Glutathione,Longevity & Bioregulators,false,0.0467,50,37,0.0154,0.1980,12.8516,10.6071,10.6071,2026-11-24..2026-11-30
+gonadorelin,Gonadorelin,Hormonal,false,9.1565,6,6,2.9250,14.9950,5.1265,,,2026-11-24..2026-11-30
+hexarelin,Hexarelin,Growth Hormone & Muscle,false,8.4000,9,8,5.3100,9.9980,1.8829,1.8271,1.8045,2026-11-24..2026-11-30
+hgh-frag-176-191,HGH Frag 176-191,Growth Hormone & Muscle,false,9.9980,3,3,5.9680,12.2400,,,,2026-11-24..2026-11-30
+humanin,Humanin,Longevity & Bioregulators,false,11.4990,2,2,9.9990,12.9990,,,,2026-11-24..2026-11-30
+igf-1-lr3,IGF-1 LR3,Growth Hormone & Muscle,false,59.9900,40,31,26.5500,299.9000,11.2957,7.8201,11.2957,2026-11-24..2026-11-30
+ipamorelin,Ipamorelin,Growth Hormone & Muscle,false,5.0820,62,45,2.0000,10.0000,5.0000,5.0000,5.0000,2026-11-24..2026-11-30
+kisspeptin-10,Kisspeptin-10,Hormonal,false,4.4500,52,35,2.0000,13.7980,6.8990,6.5708,6.8990,2026-11-24..2026-11-30
+klow-blend,KLOW Blend,Healing & Repair,true,1.2313,60,47,0.3229,3.0000,9.2919,,,2026-11-24..2026-11-30
+kpv,KPV,Immune & Anti-inflammatory,false,3.9990,60,43,1.0800,8.0000,7.4074,3.5556,7.4074,2026-11-24..2026-11-30
+l-carnitine,L-Carnitine,Mitochondrial,false,0.0758,6,5,0.0218,0.1167,5.3537,,,2026-11-24..2026-11-30
+lipo-c,Lipo-C,GLP Agonist & Weight Loss,true,0.1917,5,5,0.1537,0.2525,1.6428,,,2026-11-24..2026-11-30
+livagen,Livagen,Longevity & Bioregulators,false,1.5525,4,4,1.5525,2.0985,,,,2026-11-24..2026-11-30
+ll-37,LL-37,Immune & Anti-inflammatory,false,6.9980,22,19,4.6886,19.9980,4.2652,3.8102,4.2652,2026-11-24..2026-11-30
+matrixyl,Matrixyl,Skin & Cosmetic,false,7.7400,1,1,7.7400,7.7400,,,,2026-11-24..2026-11-30
+mazdutide,Mazdutide,GLP Agonist & Weight Loss,false,6.4741,10,7,4.6800,18.7500,4.0064,3.5719,4.0064,2026-11-24..2026-11-30
+melanotan-i,Melanotan I,Skin & Cosmetic,false,2.9990,34,30,1.6599,8.7990,5.3009,5.3009,5.3009,2026-11-24..2026-11-30
+melanotan-ii,Melanotan II,Skin & Cosmetic,false,3.0000,56,45,1.6599,9.5000,5.7232,5.7232,5.7232,2026-11-24..2026-11-30
+methylcobalamin,Methylcobalamin,Mitochondrial,false,4.5000,1,1,4.5000,4.5000,,,,2026-11-24..2026-11-30
+mgf,MGF (Mechano Growth Factor),Growth Hormone & Muscle,false,5.7485,4,2,5.1327,19.9950,,,,2026-11-24..2026-11-30
+mic-b12,MIC-B12,GLP Agonist & Weight Loss,true,6.4990,1,1,6.4990,6.4990,,,,2026-11-24..2026-11-30
+mots-c,MOTS-C,Mitochondrial,false,3.0596,112,49,1.0010,8.9000,8.8911,7.1201,8.8911,2026-11-24..2026-11-30
+n-acetyl-selank,N-Acetyl Selank,Nootropic & Neurological,false,3.0700,6,6,2.1990,4.4000,2.0009,1.8341,2.0009,2026-11-24..2026-11-30
+n-acetyl-semax,N-Acetyl Semax,Nootropic & Neurological,false,2.9400,5,4,1.9800,4.4000,,,,2026-11-24..2026-11-30
+nad,NAD+,Longevity & Bioregulators,false,0.0990,93,48,0.0261,0.6500,24.8566,14.7543,24.8566,2026-11-24..2026-11-30
+nad-mots-c-5-amino-1mq-blend,NAD+ + MOTS-C + 5-Amino-1MQ Blend,Mitochondrial,true,0.5882,7,5,0.3941,1.0833,2.7488,,,2026-11-24..2026-11-30
+ovagen,Ovagen,Longevity & Bioregulators,false,2.8746,6,4,0.9585,2.9995,,,,2026-11-24..2026-11-30
+oxytocin,Oxytocin,Hormonal,false,5.7800,38,25,2.1290,22.0000,10.3335,6.2875,6.6669,2026-11-24..2026-11-30
+p-21,P-21,Nootropic & Neurological,false,8.9990,1,1,8.9990,8.9990,,,,2026-11-24..2026-11-30
+pancragen,Pancragen,Longevity & Bioregulators,false,2.8746,6,4,1.9985,3.2495,,,,2026-11-24..2026-11-30
+pda,Pentadeca Arginate,Healing & Repair,false,3.6700,2,2,2.9400,4.4000,,,,2026-11-24..2026-11-30
+pe-22-28,PE-22-28,Nootropic & Neurological,false,3.7195,8,8,2.2050,5.3990,2.4485,1.6951,2.4485,2026-11-24..2026-11-30
+peg-mgf,PEG-MGF,Growth Hormone & Muscle,false,13.2750,5,5,13.2750,19.9950,1.5062,1.1429,1.5062,2026-11-24..2026-11-30
+pinealon,Pinealon,Longevity & Bioregulators,false,3.2395,24,20,1.9315,7.6990,3.9860,3.6490,3.9860,2026-11-24..2026-11-30
+pnc-27,PNC-27,Experimental,false,10.9980,1,1,10.9980,10.9980,,,,2026-11-24..2026-11-30
+prostamax,Prostamax,Longevity & Bioregulators,false,5.6745,2,2,3.2495,8.0995,,,,2026-11-24..2026-11-30
+pt-141,PT-141,Sexual Health,false,3.5995,52,42,1.9240,8.7990,4.5733,4.3997,4.5733,2026-11-24..2026-11-30
+retatrutide,Retatrutide,GLP Agonist & Weight Loss,false,4.1665,283,49,0.7146,17.0000,23.7895,17.0003,23.7895,2026-11-24..2026-11-30
+retatrutide-cagrilintide-blend,Retatrutide + Cagrilintide Blend,GLP Agonist & Weight Loss,true,6.1552,20,12,2.9800,11.8990,3.9930,,,2026-11-24..2026-11-30
+retatrutide-tirzepatide-blend,Retatrutide + Tirzepatide Blend,GLP Agonist & Weight Loss,true,3.8332,11,7,0.7078,5.9995,8.4759,,,2026-11-24..2026-11-30
+selank,Selank,Nootropic & Neurological,false,3.7990,60,42,1.9240,9.0000,4.6778,4.2401,4.6778,2026-11-24..2026-11-30
+semaglutide,Semaglutide,GLP Agonist & Weight Loss,false,4.8000,93,36,0.6922,15.1300,21.8578,8.2289,11.8861,2026-11-24..2026-11-30
+semaglutide-cagrilintide-blend,Semaglutide + Cagrilintide Blend,GLP Agonist & Weight Loss,true,5.4995,10,9,3.0000,17.9980,5.9993,,,2026-11-24..2026-11-30
+semax,Semax,Nootropic & Neurological,false,3.5000,59,44,1.9240,9.0000,4.6778,4.4502,4.6778,2026-11-24..2026-11-30
+semax-selank-blend,Semax + Selank Blend,Nootropic & Neurological,true,3.3171,20,16,1.8500,7.9000,4.2703,,,2026-11-24..2026-11-30
+sermorelin,Sermorelin,Growth Hormone & Muscle,false,5.9990,57,36,2.2500,15.8000,7.0222,7.0222,7.0222,2026-11-24..2026-11-30
+slu-pp-332,SLU-PP-332,Mitochondrial,false,12.9980,9,6,6.6986,15.9980,2.3883,,,2026-11-24..2026-11-30
+snap-8,Snap-8,Skin & Cosmetic,false,2.9990,23,21,1.7550,5.5000,3.1339,1.6002,2.2786,2026-11-24..2026-11-30
+ss-31,SS-31,Mitochondrial,false,3.2000,65,38,1.1694,9.9990,8.5505,8.3326,8.5505,2026-11-24..2026-11-30
+survodutide,Survodutide,GLP Agonist & Weight Loss,false,6.4990,13,10,3.7800,12.0000,3.1746,2.8578,3.1746,2026-11-24..2026-11-30
+tb-500-frag-17-23,TB-500 Frag 17-23,Healing & Repair,false,4.9990,9,8,4.3520,10.2000,2.3437,2.2672,2.3437,2026-11-24..2026-11-30
+tb-500-tb4,TB-500 Thymosin Beta-4,Healing & Repair,false,4.8000,63,39,2.2500,13.9000,6.1778,4.6349,6.1778,2026-11-24..2026-11-30
+tesamorelin,Tesamorelin,Growth Hormone & Muscle,false,5.4497,106,48,2.2139,17.0000,7.6788,6.5385,7.6788,2026-11-24..2026-11-30
+tesamorelin-ipamorelin-blend,Tesamorelin + Ipamorelin Blend,Growth Hormone & Muscle,true,6.2012,28,23,2.9527,18.0000,6.0962,,,2026-11-24..2026-11-30
+testagen,Testagen,Longevity & Bioregulators,false,2.6248,10,6,1.3275,3.3995,2.5608,,,2026-11-24..2026-11-30
+thymalin,Thymalin,Immune & Anti-inflammatory,false,4.4990,3,3,2.3110,6.9990,,,,2026-11-24..2026-11-30
+thymogen,Thymogen,Immune & Anti-inflammatory,false,2.1910,2,2,1.1325,3.2495,,,,2026-11-24..2026-11-30
+thymosin-alpha-1,Thymosin Alpha 1,Immune & Anti-inflammatory,false,6.4990,51,36,2.9250,13.9000,4.7521,4.3438,4.7521,2026-11-24..2026-11-30
+thymulin,Thymulin,Immune & Anti-inflammatory,false,3.9990,3,3,3.4990,4.9000,,,,2026-11-24..2026-11-30
+tirzepatide,Tirzepatide,GLP Agonist & Weight Loss,false,2.9340,242,49,0.5636,12.0000,21.2917,13.2003,21.2917,2026-11-24..2026-11-30
+vesugen,Vesugen,Longevity & Bioregulators,false,3.5245,4,4,2.9995,4.4995,,,,2026-11-24..2026-11-30
+vilon,Vilon,Longevity & Bioregulators,false,3.1245,2,2,2.9995,3.2495,,,,2026-11-24..2026-11-30
+vip,VIP,Nootropic & Neurological,false,5.8000,31,25,3.8970,13.8000,3.5412,4.0000,3.0793,2026-11-24..2026-11-30
+vitamin-b12,Vitamin B12,Mitochondrial,false,2.1242,5,3,1.6743,3.9990,,,,2026-11-24..2026-11-30
+wolverine-blend,Wolverine Blend,Healing & Repair,true,4.0000,103,49,1.5152,11.9000,7.8535,,,2026-11-24..2026-11-30

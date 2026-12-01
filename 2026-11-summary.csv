@@ -1,0 +1,29 @@
+metric,scope,value,n,as_of
+panel_compounds,matched pairs,98,2578,2026-11-01..2026-11-07 -> 2026-11-24..2026-11-30
+panel_vendors,matched pairs,46,2578,2026-11-01..2026-11-07 -> 2026-11-24..2026-11-30
+unchanged_listings,matched pairs,1718,2578,2026-11-01..2026-11-07 -> 2026-11-24..2026-11-30
+listings_fell,matched pairs,789,2578,2026-11-01..2026-11-07 -> 2026-11-24..2026-11-30
+listings_rose,matched pairs,71,2578,2026-11-01..2026-11-07 -> 2026-11-24..2026-11-30
+median_pct_change_among_movers,matched pairs,-30.7692,860,2026-11-01..2026-11-07 -> 2026-11-24..2026-11-30
+price_per_mg_p25,all (blends excluded),2.2500,2773,2026-11-24..2026-11-30
+price_per_mg_p75,all (blends excluded),6.4000,2773,2026-11-24..2026-11-30
+median_price_per_mg_listing_weighted,all (blends excluded),3.9990,2773,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,all (blends excluded),3.9995,86,2026-11-24..2026-11-30
+mean_pct_change,matched pairs,-6.7623,2578,2026-11-01..2026-11-07 -> 2026-11-24..2026-11-30
+median_pct_change,matched pairs,0.0000,2578,2026-11-01..2026-11-07 -> 2026-11-24..2026-11-30
+median_listing_spread,compounds on >=5 vendors,4.7977,58,2026-11-24..2026-11-30
+fixed_basket_median_price_per_mg_compound_weighted,previous close,4.0870,85,2026-10-25..2026-10-31
+fixed_basket_median_price_per_mg_compound_weighted,current close,4.0000,85,2026-11-24..2026-11-30
+matched_vendor_median_listing_spread,previous close,4.3438,53,2026-10-25..2026-10-31
+matched_vendor_median_listing_spread,current close,4.6778,53,2026-11-24..2026-11-30
+coverage_priced_listings,previous close,2208,46,2026-10-25..2026-10-31
+coverage_priced_listings,current close,2773,50,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"GLP Agonist & Weight Loss",6.4741,9,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"Growth Hormone & Muscle",7.4497,14,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"Healing & Repair",4.1495,6,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"Hormonal",5.7800,3,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"Immune & Anti-inflammatory",4.2490,6,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"Longevity & Bioregulators",2.8746,19,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"Mitochondrial",3.0596,7,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"Nootropic & Neurological",3.7990,13,2026-11-24..2026-11-30
+median_price_per_mg_compound_weighted,"Skin & Cosmetic",2.9990,6,2026-11-24..2026-11-30
